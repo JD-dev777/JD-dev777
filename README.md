@@ -120,7 +120,7 @@ Total: 32 deaths · 2 checkpoints passed
 
 <img src="https://streak-stats.demolab.com?user=JD-dev777&hide_border=true&background=07110a&stroke=0f3d22&ring=5cff8f&fire=ff6b6b&currStreakLabel=eaffef&sideLabels=5cff8f&currStreakNum=eaffef&sideNums=eaffef&dates=7a9a84" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JD-dev777&bg_color=07110a&color=5cff8f&line=ff6b6b&point=ffffff&area=true&area_color=0f3d22&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JD-dev777&bg_color=07110a&color=5cff8f&line=ff6b6b&point=ffffff&area=true&area_color=0f3d22&hide_border=true" width="100%" />
 
 </div>
 
