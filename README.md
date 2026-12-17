@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:07110a,45:0f3d22,100:7a0f1c&text=Natsuki%20Subaru&fontColor=eaffef&fontSize=64&fontAlignY=42&desc=%22Start%20from%20zero.%22&descColor=ff6b6b&descAlignY=68&descSize=22&animation=fadeIn" width="100%" />
 
-<img src="./assets/banner1.jpg" width="100%" alt="Natsuki Subaru banner" />
+<img src="./assets/top_banner.jpeg" width="100%" alt="Natsuki Subaru banner" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=5CFF8F&center=true&vCenter=true&width=700&lines=I'm+Natsuki+Subaru.+Developer.+Bot+builder.;Died+twice+today.+Shipped+once.;Every+failed+deploy+is+a+checkpoint.;I'll+get+it+right.+Even+if+it+takes+one+more+loop." />
 
@@ -24,7 +24,7 @@
 <tr>
 <td width="40%" align="center">
 
-<img src="./assets/subaru-portrait.jpeg" width="260" alt="Natsuki Subaru" /><br/>
+<img src="./assets/subaru_natsuki_potrait.jpeg" width="260" alt="Natsuki Subaru" /><br/>
 <sub><b>Natsuki Subaru</b><br/>Knight of Nothing · Bot Smith</sub>
 
 </td>
@@ -56,7 +56,7 @@ I build Discord bots and web projects. Every time something crashes, I respawn a
 <tr>
 <td align="center" width="100%">
 
-<img src="./assets/rem.jpeg" width="170" alt="Lumen" /><br/>
+<img src="./assets/Rem.webp" width="170" alt="Lumen" /><br/>
 <h3>🔆 <a href="https://github.com/JD-dev777/Lumen-cv2">Lumen-cv2</a></h3>
 <sub>Open-source Discord bot, version 2 of the idea.<br/>Cleaner code, smoother commands, fewer deaths.</sub><br/><br/>
 <img src="https://img.shields.io/badge/Status-Live-5cff8f?style=flat-square&labelColor=07110a" />
@@ -129,9 +129,9 @@ Total: 32 deaths · 2 checkpoints passed
 ## 🎞️ &nbsp;Memories
 
 <div align="center">
-<img src="./assets/subaru-portrait.jpeg" height="170" />
-<img src="./assets/rem.jpeg" height="170" />
-<img src="./assets/emilia.jpeg" height="170" />
+<img src="./assets/emilia_1.jpeg" height="210" />
+<img src="./assets/somewhere_in_middle_subaru.jpeg" height="210" />
+<img src="./assets/Rem.webp" height="210" />
 </div>
 
 ---
@@ -145,7 +145,7 @@ Total: 32 deaths · 2 checkpoints passed
 
 ![Visitors](https://komarev.com/ghpvc/?username=JD-dev777&label=Loops+Visited&color=0f3d22&style=for-the-badge)
 
-<img src="./assets/banner2.jpg" width="100%" alt="Natsuki Subaru banner 2" />
+<img src="./assets/footer_banner.jpeg" width="100%" alt="Natsuki Subaru banner 2" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:7a0f1c,50:0f3d22,100:07110a&text=I%27ll%20save%20everyone.%20Even%20my%20servers.&fontColor=eaffef&fontSize=18&fontAlignY=70" width="100%" />
 
