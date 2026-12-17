@@ -1,171 +1,162 @@
-<!-- Replace YOUR_USERNAME everywhere. Put your images in an /assets folder in the repo. -->
+<!-- Put your images in an /assets folder in the repo. -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:1a0b2e,50:4b2a7b,100:8e7cc3&text=Beyond%20the%20Gray%20Fog&fontColor=e8dcff&fontSize=52&fontAlignY=38&desc=Return%20by%20Death%20%C2%B7%20Sequence%209%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:07110a,45:0f3d22,100:7a0f1c&text=Natsuki%20Subaru&fontColor=eaffef&fontSize=64&fontAlignY=42&desc=%22Start%20from%20zero.%22&descColor=ff6b6b&descAlignY=68&descSize=22&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=B79CFF&center=true&vCenter=true&width=640&lines=%22The+Fool+that+doesn't+belong+to+this+era%22;%22I'll+save+you.+Even+if+I+have+to+die+a+thousand+times.%22;Building+Discord+bots+%26+glassmorphic+web+apps;Every+bug+is+just+another+Return+by+Death" alt="typing" />
+<img src="./assets/banner.jpeg" width="100%" alt="Natsuki Subaru banner" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=5CFF8F&center=true&vCenter=true&width=700&lines=I'm+Natsuki+Subaru.+Developer.+Bot+builder.;Died+twice+today.+Shipped+once.;Every+failed+deploy+is+a+checkpoint.;I'll+get+it+right.+Even+if+it+takes+one+more+loop." />
 
 <br/>
 
-![Fool](https://img.shields.io/badge/Pathway-The_Fool-6a4c93?style=for-the-badge&logo=discord&logoColor=white)
-![Re:Zero](https://img.shields.io/badge/Re:Zero-Return_by_Death-7b2cbf?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Digesting_the_Potion-4b2a7b?style=for-the-badge)
+![Return by Death](https://img.shields.io/badge/Authority-Return_by_Death-7a0f1c?style=for-the-badge)
+![Bots](https://img.shields.io/badge/Bots_Built-Lumen--cv2_%C2%B7_Kuroo-0f3d22?style=for-the-badge&logo=discord&logoColor=5cff8f)
+![Mood](https://img.shields.io/badge/Mood-Never_Giving_Up-5cff8f?style=for-the-badge&labelColor=07110a)
 
 </div>
 
 ---
 
-## 🃏 &nbsp;Tarot Club Membership Card
+## 🟢 &nbsp;Who Am I
+
+<table>
+<tr>
+<td width="40%" align="center">
+
+<img src="./assets/subaru-portrait.png" width="260" alt="Natsuki Subaru" /><br/>
+<sub><b>Natsuki Subaru</b><br/>Knight of Nothing · Bot Smith</sub>
+
+</td>
+<td width="60%">
+
+```yaml
+name:      Natsuki Subaru
+role:      Developer
+weapon:    Python, JavaScript, stubbornness
+ability:   Return by Death (git revert --hard)
+side_gig:  Building Discord bots
+motto:     "Only I remember the bug. So only I can fix it."
+weakness:  Overconfidence at 3 AM
+fuel:      Snacks and determination
+```
+
+I build Discord bots and web projects. Every time something crashes, I respawn at the last commit, remember what went wrong, and try again with a better plan.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🤖 &nbsp;Loops Cleared (My Bots)
 
 <div align="center">
 <table>
 <tr>
 <td align="center" width="50%">
 
-<img src="./assets/klein.png" width="260" alt="Klein Moretti" /><br/>
-<b>🌫️ Lord of the Mysteries</b><br/>
-<i>"The Fool" · Klein Moretti</i>
+<img src="./assets/rem.png" width="170" alt="Lumen" /><br/>
+<h3>🔆 <a href="https://github.com/JD-dev777/Lumen-cv2">Lumen-cv2</a></h3>
+<sub>Open-source Discord bot, version 2 of the idea.<br/>Cleaner code, smoother commands, fewer deaths.</sub><br/><br/>
+<img src="https://img.shields.io/badge/Status-Live-5cff8f?style=flat-square&labelColor=07110a" />
+<img src="https://img.shields.io/badge/Open_Source-Yes-0f3d22?style=flat-square&logo=github&logoColor=5cff8f" /><br/><br/>
+<a href="https://github.com/JD-dev777/Lumen-cv2"><img src="https://img.shields.io/badge/View_on_GitHub-Lumen--cv2-7a0f1c?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 <td align="center" width="50%">
 
-<img src="./assets/subaru.png" width="260" alt="Subaru" /><br/>
-<b>💎 Re:Zero</b><br/>
-<i>"Return by Death" · Natsuki Subaru</i>
+<img src="./assets/emilia.png" width="170" alt="Kuroo" /><br/>
+<h3>🐈‍⬛ Kuroo</h3>
+<sub>Open-source all-in-one Discord bot.<br/>Lots of features, whole lot of late nights.</sub><br/><br/>
+<img src="https://img.shields.io/badge/Status-Coming_Soon-ff6b6b?style=flat-square&labelColor=07110a" />
+<img src="https://img.shields.io/badge/Built_with-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 
 </td>
 </tr>
 </table>
 </div>
 
-> 🔮 *Drop your favorite art into `/assets` and swap the file names above. Square or portrait crops look best.*
+> 💬 *Lumen-cv2 is the "after Return by Death" version: everything I learned from the first run, rebuilt properly.*
 
 ---
 
-## 👤 &nbsp;About Me
-
-```yaml
-codename:    "The Fool"
-pathway:     Seer -> Clown -> Magician -> Faceless -> Marionettist -> Bizarro Sorcerer -> Scholar of Yore
-current:     Sequence 9 - Seer (still leveling up)
-witch_trait: "Obsessed with shipping, not stalling"
-loop:        build -> break -> Return by Death -> build better
-```
-
-- 🤖 I build **Discord bots** with custom emoji, music, moderation and setup systems
-- 🌐 I'm making **Nex CodeX**, a dark glassmorphic hub for Discord tools, web apps, my portfolio, and free code anyone can use
-- 🕰️ I treat every failed deploy like a Return by Death checkpoint: respawn, remember, improve
-- 📜 Favorite way to unwind: reading **LotM** theory and re-watching **Re:Zero** arcs
-
----
-
-## 🛠️ &nbsp;Pathway Skills
+## ⚔️ &nbsp;Subaru's Toolkit
 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Discord](https://img.shields.io/badge/Discord_Bots-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord_Bots-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
-| Sequence | Skill | Mastery |
-|:--:|:--|:--|
-| **9 · Seer** | Reading logs and tracing bugs | ▰▰▰▰▰▰▰▰▱▱ |
-| **8 · Clown** | Quick fixes under pressure | ▰▰▰▰▰▰▰▱▱▱ |
-| **7 · Magician** | UI that feels like magic | ▰▰▰▰▰▰▰▱▱▱ |
-| **6 · Faceless** | Adapting to any stack | ▰▰▰▰▰▰▱▱▱▱ |
-| **5 · Marionettist** | Controlling bots and APIs | ▰▰▰▰▰▱▱▱▱▱ |
+| Ability | What it does | Level |
+|:--|:--|:--|
+| ♻️ **Return by Death** | Roll back after a broken deploy | ▰▰▰▰▰▰▰▰▰▰ |
+| 🔥 **Never Quit** | Keeps debugging when everyone else gave up | ▰▰▰▰▰▰▰▰▰▱ |
+| 🗣️ **Big Talk** | Sounds confident even when the code is on fire | ▰▰▰▰▰▰▰▰▱▱ |
+| 🧠 **Remembering the Loop** | Never makes the same bug twice (mostly) | ▰▰▰▰▰▰▰▱▱▱ |
+| 🛡️ **Protect Friends** | Fixes the bug that breaks other people's servers | ▰▰▰▰▰▰▰▰▱▱ |
 
 ---
 
-## 🏰 &nbsp;Roswaal Mansion Projects
+## 💀 &nbsp;Death Counter
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="./assets/rem.png" width="150" alt="Rem" /><br/>
-<b>🌙 Moonveil</b><br/>
-<sub>Discord bot with auto-uploaded custom emojis</sub>
-</td>
-<td align="center" width="33%">
-<img src="./assets/emilia.png" width="150" alt="Emilia" /><br/>
-<b>❄️ Nex CodeX</b><br/>
-<sub>Glassmorphic hub for web apps and free code</sub>
-</td>
-<td align="center" width="33%">
-<img src="./assets/klein-chibi.png" width="150" alt="Klein" /><br/>
-<b>🕯️ Klein Moretti Bot</b><br/>
-<sub>Lord of the Mysteries themed Discord bot</sub>
-</td>
-</tr>
-</table>
-</div>
+```text
+Deaths this week
+────────────────────────────────────────────
+Syntax errors .............. ██████████  10
+"It worked on my PC" ....... ███████░░░   7
+Forgot to restart the bot .. █████░░░░░   5
+Missing a comma ............ ████████░░   8
+Actually shipped ........... ██░░░░░░░░   2
+────────────────────────────────────────────
+Total: 32 deaths · 2 checkpoints passed
+```
 
 ---
 
-## 📊 &nbsp;Records of the Witch's Library
+## 📊 &nbsp;Records Only I Remember
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d0618&title_color=b79cff&icon_color=8e7cc3&text_color=e8dcff" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d0618&title_color=b79cff&text_color=e8dcff" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=JD-dev777&show_icons=true&hide_border=true&bg_color=07110a&title_color=5cff8f&icon_color=ff6b6b&text_color=eaffef" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JD-dev777&layout=compact&hide_border=true&bg_color=07110a&title_color=5cff8f&text_color=eaffef" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0d0618&stroke=8e7cc3&ring=b79cff&fire=b79cff&currStreakLabel=e8dcff&sideLabels=b79cff&currStreakNum=e8dcff&sideNums=e8dcff&dates=8e7cc3" />
+<img src="https://streak-stats.demolab.com?user=JD-dev777&hide_border=true&background=07110a&stroke=0f3d22&ring=5cff8f&fire=ff6b6b&currStreakLabel=eaffef&sideLabels=5cff8f&currStreakNum=eaffef&sideNums=eaffef&dates=7a9a84" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JD-dev777&bg_color=07110a&color=5cff8f&line=ff6b6b&point=ffffff&area=true&area_color=0f3d22&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-## 🎴 &nbsp;Favorite Characters
+## 🎞️ &nbsp;Memories
 
 <div align="center">
-<table>
-<tr>
-<td align="center"><img src="./assets/audrey.png" width="120" /><br/><sub><b>Audrey Hall</b><br/>Justice</sub></td>
-<td align="center"><img src="./assets/alger.png" width="120" /><br/><sub><b>Alger Wilson</b><br/>The Hanged Man</sub></td>
-<td align="center"><img src="./assets/rem2.png" width="120" /><br/><sub><b>Rem</b><br/>Oni Maid</sub></td>
-<td align="center"><img src="./assets/beatrice.png" width="120" /><br/><sub><b>Beatrice</b><br/>Forbidden Library</sub></td>
-<td align="center"><img src="./assets/ram.png" width="120" /><br/><sub><b>Ram</b><br/>Mansion Maid</sub></td>
-</tr>
-</table>
+<img src="./assets/g1.png" height="150" />
+<img src="./assets/g2.png" height="150" />
+<img src="./assets/g3.png" height="150" />
+<img src="./assets/g4.png" height="150" />
 </div>
 
 ---
 
-## 🔮 &nbsp;Words I Code By
+## 📬 &nbsp;Find Me
 
 <div align="center">
 
-| 🌫️ Lord of the Mysteries | 💎 Re:Zero |
-|:--:|:--:|
-| *Never stare at the unknown too long.* | *Start from zero, then do better.* |
-| *Prepare for the worst, plan for every sequence.* | *Failing is just data for the next loop.* |
-| *Fake it until the potion digests.* | *Smile first, debug later.* |
+[![Discord](https://img.shields.io/badge/Discord-Talk_to_Me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1560653297482731542)
+[![GitHub](https://img.shields.io/badge/GitHub-JD-dev777-0f3d22?style=for-the-badge&logo=github&logoColor=5cff8f)](https://github.com/JD-dev777)
 
-</div>
+![Visitors](https://komarev.com/ghpvc/?username=JD-dev777&label=Loops+Visited&color=0f3d22&style=for-the-badge)
 
----
+<img src="./assets/banner2.jpeg" width="100%" alt="Natsuki Subaru banner 2" />
 
-## 🤝 &nbsp;Contact the Fool
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-YOUR_TAG-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR_ID)
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR_USERNAME-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8e7cc3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_SITE.com)
-
-<br/>
-
-![Visitors](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Souls+Visited&color=6a4c93&style=for-the-badge)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:8e7cc3,50:4b2a7b,100:1a0b2e&section=footer&text=Return%20by%20Death%20%C2%B7%20Praise%20the%20Fool&fontColor=e8dcff&fontSize=20&fontAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:7a0f1c,50:0f3d22,100:07110a&text=I%27ll%20save%20everyone.%20Even%20my%20servers.&fontColor=eaffef&fontSize=18&fontAlignY=70" width="100%" />
 
 </div>
