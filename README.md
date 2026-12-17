@@ -4,14 +4,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:07110a,45:0f3d22,100:7a0f1c&text=Natsuki%20Subaru&fontColor=eaffef&fontSize=64&fontAlignY=42&desc=%22Start%20from%20zero.%22&descColor=ff6b6b&descAlignY=68&descSize=22&animation=fadeIn" width="100%" />
 
-<img src="./assets/banner.jpeg" width="100%" alt="Natsuki Subaru banner" />
+<img src="./assets/banner1.jpeg" width="100%" alt="Natsuki Subaru banner" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=5CFF8F&center=true&vCenter=true&width=700&lines=I'm+Natsuki+Subaru.+Developer.+Bot+builder.;Died+twice+today.+Shipped+once.;Every+failed+deploy+is+a+checkpoint.;I'll+get+it+right.+Even+if+it+takes+one+more+loop." />
 
 <br/>
 
 ![Return by Death](https://img.shields.io/badge/Authority-Return_by_Death-7a0f1c?style=for-the-badge)
-![Bots](https://img.shields.io/badge/Bots_Built-Lumen--cv2_%C2%B7_Kuroo-0f3d22?style=for-the-badge&logo=discord&logoColor=5cff8f)
+![Bots](https://img.shields.io/badge/Bot_Built-Lumen--cv2-0f3d22?style=for-the-badge&logo=discord&logoColor=5cff8f)
 ![Mood](https://img.shields.io/badge/Mood-Never_Giving_Up-5cff8f?style=for-the-badge&labelColor=07110a)
 
 </div>
@@ -49,12 +49,12 @@ I build Discord bots and web projects. Every time something crashes, I respawn a
 
 ---
 
-## 🤖 &nbsp;Loops Cleared (My Bots)
+## 🤖 &nbsp;Loop Cleared (My Bot)
 
 <div align="center">
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="100%">
 
 <img src="./assets/rem.png" width="170" alt="Lumen" /><br/>
 <h3>🔆 <a href="https://github.com/JD-dev777/Lumen-cv2">Lumen-cv2</a></h3>
@@ -62,15 +62,6 @@ I build Discord bots and web projects. Every time something crashes, I respawn a
 <img src="https://img.shields.io/badge/Status-Live-5cff8f?style=flat-square&labelColor=07110a" />
 <img src="https://img.shields.io/badge/Open_Source-Yes-0f3d22?style=flat-square&logo=github&logoColor=5cff8f" /><br/><br/>
 <a href="https://github.com/JD-dev777/Lumen-cv2"><img src="https://img.shields.io/badge/View_on_GitHub-Lumen--cv2-7a0f1c?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-<td align="center" width="50%">
-
-<img src="./assets/emilia.png" width="170" alt="Kuroo" /><br/>
-<h3>🐈‍⬛ Kuroo</h3>
-<sub>Open-source all-in-one Discord bot.<br/>Lots of features, whole lot of late nights.</sub><br/><br/>
-<img src="https://img.shields.io/badge/Status-Coming_Soon-ff6b6b?style=flat-square&labelColor=07110a" />
-<img src="https://img.shields.io/badge/Built_with-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 
 </td>
 </tr>
@@ -138,10 +129,9 @@ Total: 32 deaths · 2 checkpoints passed
 ## 🎞️ &nbsp;Memories
 
 <div align="center">
-<img src="./assets/g1.png" height="150" />
-<img src="./assets/g2.png" height="150" />
-<img src="./assets/g3.png" height="150" />
-<img src="./assets/g4.png" height="150" />
+<img src="./assets/subaru-portrait.png" height="170" />
+<img src="./assets/rem.png" height="170" />
+<img src="./assets/emilia.png" height="170" />
 </div>
 
 ---
