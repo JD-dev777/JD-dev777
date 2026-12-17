@@ -56,7 +56,7 @@ I build Discord bots and web projects. Every time something crashes, I respawn a
 <tr>
 <td align="center" width="100%">
 
-<img src="./assets/Rem.webp" width="170" alt="Lumen" /><br/>
+<img src="./assets/Rem.gif" width="170" alt="Lumen" /><br/>
 <h3>🔆 <a href="https://github.com/JD-dev777/Lumen-cv2">Lumen-cv2</a></h3>
 <sub>Open-source Discord bot, version 2 of the idea.<br/>Cleaner code, smoother commands, fewer deaths.</sub><br/><br/>
 <img src="https://img.shields.io/badge/Status-Live-5cff8f?style=flat-square&labelColor=07110a" />
@@ -129,9 +129,9 @@ Total: 32 deaths · 2 checkpoints passed
 ## 🎞️ &nbsp;Memories
 
 <div align="center">
-<img src="./assets/emilia_1.jpeg" height="210" />
+<img src="./assets/emilia.jpeg" height="210" />
 <img src="./assets/somewhere_in_middle_subaru.jpeg" height="210" />
-<img src="./assets/Rem.webp" height="210" />
+<img src="./assets/Rem.gif" height="210" />
 </div>
 
 ---
