@@ -24,7 +24,7 @@
 <tr>
 <td width="40%" align="center">
 
-<img src="./assets/subaru-portrait.png" width="260" alt="Natsuki Subaru" /><br/>
+<img src="./assets/subaru-portrait.jpg" width="260" alt="Natsuki Subaru" /><br/>
 <sub><b>Natsuki Subaru</b><br/>Knight of Nothing · Bot Smith</sub>
 
 </td>
@@ -56,7 +56,7 @@ I build Discord bots and web projects. Every time something crashes, I respawn a
 <tr>
 <td align="center" width="100%">
 
-<img src="./assets/rem.png" width="170" alt="Lumen" /><br/>
+<img src="./assets/rem.jpg" width="170" alt="Lumen" /><br/>
 <h3>🔆 <a href="https://github.com/JD-dev777/Lumen-cv2">Lumen-cv2</a></h3>
 <sub>Open-source Discord bot, version 2 of the idea.<br/>Cleaner code, smoother commands, fewer deaths.</sub><br/><br/>
 <img src="https://img.shields.io/badge/Status-Live-5cff8f?style=flat-square&labelColor=07110a" />
@@ -129,9 +129,9 @@ Total: 32 deaths · 2 checkpoints passed
 ## 🎞️ &nbsp;Memories
 
 <div align="center">
-<img src="./assets/subaru-portrait.png" height="170" />
-<img src="./assets/rem.png" height="170" />
-<img src="./assets/emilia.png" height="170" />
+<img src="./assets/subaru-portrait.jpg" height="170" />
+<img src="./assets/rem.jpg" height="170" />
+<img src="./assets/emilia.jpg" height="170" />
 </div>
 
 ---
