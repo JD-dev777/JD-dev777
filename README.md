@@ -2,9 +2,11 @@
 
 <div align="center">
 
-  <img src="./ascii.svg" width="460" alt="JD-dev777"/>
+  
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:07110a,45:0f3d22,100:7a0f1c&text=Natsuki%20Subaru&fontColor=eaffef&fontSize=64&fontAlignY=42&desc=%22Start%20from%20zero.%22&descColor=ff6b6b&descAlignY=68&descSize=22&animation=fadeIn" width="100%" />
+
+<img src="./ascii.svg" width="460" alt="JD-dev777"/>
 
 <img src="./assets/top_banner.jpeg" width="100%" alt="Natsuki Subaru banner" />
 
